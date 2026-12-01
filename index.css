@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100..900&display=swap');
+
+*{
+  font-family: 'Poppins', sans-serif;
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior: smooth;
+}
+header{
+    background-color: #f0f0f0;
+    width:100%;
+    position:fixed;
+    left:0;
+    right:0;
+    z-index: 1000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 200px;
+}
+header .logo{
+    text-decoration:none;
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #3a6cf4;
+    text-transform: uppercase;
+}
+.navigation a{
+    text-decoration:none;
+    padding-left:30px;
+    color:#3a6cf4;
+    font-size: 1.1em;
+    font-weight: 500;
+}
+.navigation a:hover{
+    color:#601cfc;
+}
+section{
+    padding:100px 200px;
+}
+.main{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    background-image: url(/assests/background.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+}
+.main h2{   
+    color:#fff;
+    font-size:1.4em;
+    font-weight: 500;
+}
+.main h2 span{
+    display:inline-block;    
+    color:#4e9cff;
+    font-size: 3em;
+    font-weight: 600;
+    margin-top:10px;
+}
+.main h3{
+    color:#fff;
+    font-size: 2em;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top:10px;
+    margin-bottom: 30px;
+}
+.main-button{
+    letter-spacing: 1px;
+    color:#fff;
+    background-color: #3a6cf4;
+    font-size: 1.1em;
+    font-weight: 500;
+    display:inline-block;
+    padding:0.9375em 2.1875em;
+    letter-spacing: 1px;
+    border-radius: 15px;
+    margin-bottom:40px;
+    text-decoration:none;
+    transition:0.7s ease;
+}
+.main-button:hover{
+    background-color: #0a49f6;
+    transform:scale(1.1);
+}
+.social-icons a{
+    color:#fff;
+    display: inline-block;
+    font-size: 1.7em;
+    padding-right:15px;
+    transition: transform 0.3s ease, color 0.3s ease;
+
+}
+.social-icons a:hover{
+    color:#4e9cff;
+    transform:scale(1.2);
+}
+.title{
+    display:flex;
+    justify-content: center;
+    color:#3a6cf4;
+    font-size: 2em;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+.content{
+    display:flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    
+}.card{
+    background-color: #f0f0f0;
+    width:21.25em;
+    box-shadow:0px 5px 25px rgba(1,1,1, 0.15); 
+    border-radius: 10px;
+    padding:25px;
+    margin:15px;
+    transition: transform 0.7s ease, box-shadow 0.3s ease;
+}
+.icon{
+    color:#3a6cf4;
+    font-size: 8em;
+    text-align: center;
+}
+.info{
+    text-align: center;
+}
+.info h3{
+    color:#0a49f6;
+    font-size: 1.2em;
+    font-weight: 600;
+    margin:10px;
+} 
+.card:hover{
+    transform:scale(1.1);
+    box-shadow:0px 5px 25px rgba(1,1,1, 0.3);
+}
+.projects{
+    background-color: #000016;
+    padding:100px 100px;
+}
+.projects .content{
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+    margin:30px auto;
+    max-width: 1200px;
+}
+.project-card{
+    background-color: white;
+    border:1px solid white;
+    overflow:hidden;
+    border-radius: 10px;
+    margin:1.16%;
+    width:31%;
+    transition:transform 0.7s ease;
+}
+.project-card:hover{
+    transform:scale(1.1);
+}
+.project-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+
+}
+.project-card:hover .project-image{
+    opacity:0.9;
+}
+.project-info{
+    padding:1em;
+}
+.project-category{
+    font-size: 0.8em;
+    color:#000;
+}
+.project-title{
+    display:flex;
+    justify-content: space-between;
+    text-transform: uppercase;
+    font-weight: 800;
+    margin-top:10px;
+}
+.more-details{
+    text-decoration:none;
+    color:#3a6cf4;
+    font-size: 0.9em;
+    font-weight: 600;
+}
+.more-details:hover{
+    color:#601cfc;
+}
+.contact .icon{
+    font-size: 4.5em;
+
+}
+.contact .info h3{
+    color:#000;
+    text-align: center;
+ }
+ .contact .info p{
+    font-size: 1.5em;
+}
+footer{
+    background-color: #000016;
+    color:#fff;
+    display:flex;
+    justify-content: space-between;
+    padding:2em;
+}
+.footer-title{
+    font-size: 1.5em;
+    font-weight: 600;
+}
+.footer-title span{
+    color:#3a6cf4;
+}
+.footer .social-icons a{
+    color:#fff;
+    font-size: 1.3em;
+    padding:0 12px 0 0;
+}
